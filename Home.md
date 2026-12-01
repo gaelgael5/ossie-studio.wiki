@@ -15,7 +15,7 @@ Le wiki est rangé **par modèle**. Pour chaque type de modèle qu'Ossie sait de
 
 ## DMN — décisions
 
-*À venir.*
+- [[DMN en accéléré|DMN-en-accéléré]] : lire et corriger une décision dans Ossie Studio (schéma des exigences, table de décision, politiques de résultat, FEEL, exemple, règles d'or, glossaire).
 
 ## JSON Schema — modèles de données
 

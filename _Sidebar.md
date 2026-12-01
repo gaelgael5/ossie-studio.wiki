@@ -7,7 +7,7 @@
 - [[ArchiMate en accéléré|ArchiMate-en-accéléré]]
 
 **DMN — décisions**
-- *à venir*
+- [[DMN en accéléré|DMN-en-accéléré]]
 
 **JSON Schema — modèles de données**
 - *à venir*
