@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440"><style>text{font:12px Inter,Helvetica,Arial,sans-serif;fill:#1c2529}.t{stroke:#2a3a40;fill:none;stroke-width:1.6}.tf{stroke:#2a3a40;fill:#ffffff;stroke-width:1.6}.ep{stroke-width:3.4}.pt{stroke-dasharray:4 4}.lab{fill:#5a6b72;font-size:11px}</style><rect width="940" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="fl" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" style="fill: #2a3a40"/></marker>
+    <marker id="flc" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M.8 .8 L9 4.5 L.8 8.2 Z" style="fill: #ffffff; stroke: #2a3a40; stroke-width: 1.2"/></marker>
+  </defs>
+
+  <!-- piscine principale : 2 couloirs -->
+  <rect class="tf" x="30" y="20" width="880" height="280"/>
+  <path class="t" d="M58 20 v280"/>
+  <path class="t" d="M86 20 v280 M86 160 h824"/>
+  <text transform="rotate(-90 44,160)" x="44" y="164" text-anchor="middle" style="font-weight:600">Vente en ligne</text>
+  <text transform="rotate(-90 72,90)" x="72" y="94" text-anchor="middle" class="lab">Client</text>
+  <text transform="rotate(-90 72,230)" x="72" y="234" text-anchor="middle" class="lab">Service des ventes</text>
+
+  <!-- couloir Client -->
+  <circle class="tf" cx="150" cy="90" r="17"/>
+  <text x="150" y="128" text-anchor="middle">Commande passée</text>
+  <rect class="tf" x="220" y="62" width="130" height="56" rx="8"/>
+  <circle class="t" cx="231" cy="72" r="2.4"/><path class="t" d="M227 78 a4.2 4.2 0 0 1 8.4 0"/>
+  <text x="285" y="86" text-anchor="middle">Confirmer</text><text x="285" y="101" text-anchor="middle">l'adresse</text>
+  <path class="t" d="M167 90 H220" marker-end="url(#fl)"/>
+
+  <!-- passage au couloir Ventes -->
+  <path class="t" d="M285 118 V202 H330" marker-end="url(#fl)"/>
+
+  <!-- couloir Ventes -->
+  <rect class="tf" x="330" y="174" width="130" height="56" rx="8"/>
+  <circle class="t" cx="341" cy="184" r="2.4"/><path class="t" d="M337 190 a4.2 4.2 0 0 1 8.4 0"/>
+  <text x="395" y="198" text-anchor="middle">Vérifier</text><text x="395" y="213" text-anchor="middle">la commande</text>
+
+  <path class="tf" d="M520 178 L544 202 L520 226 L496 202 Z"/>
+  <path class="t" d="M513 195 l14 14 M527 195 l-14 14"/>
+  <text x="520" y="168" text-anchor="middle">Commande valide ?</text>
+  <path class="t" d="M460 202 H496" marker-end="url(#fl)"/>
+
+  <rect class="tf" x="600" y="174" width="140" height="56" rx="8"/>
+  <circle class="t" cx="612" cy="186" r="3.6"/><path class="t" d="M612 180.6v1.8 M612 189.6v1.8 M606.6 186h1.8 M615.6 186h1.8 M608.2 182.2l1.3 1.3 M614.5 188.5l1.3 1.3 M615.8 182.2l-1.3 1.3 M609.5 188.5l-1.3 1.3"/>
+  <text x="670" y="198" text-anchor="middle">Expédier</text><text x="670" y="213" text-anchor="middle">la commande</text>
+  <path class="t" d="M544 202 H600" marker-end="url(#fl)"/>
+  <text x="566" y="194" class="lab">oui</text>
+
+  <circle class="tf ep" cx="810" cy="202" r="17"/>
+  <text x="810" y="240" text-anchor="middle">Commande expédiée</text>
+  <path class="t" d="M740 202 H792" marker-end="url(#fl)"/>
+
+  <circle class="tf ep" cx="520" cy="268" r="15"/>
+  <text x="565" y="273" >Commande rejetée</text>
+  <path class="t" d="M520 226 V252" marker-end="url(#fl)"/>
+  <text x="527" y="245" class="lab">non</text>
+
+  <!-- dataset associé -->
+  <path class="tf" d="M360 252 c0 -4.5 50 -4.5 50 0 v30 c0 4.5 -50 4.5 -50 0 z"/>
+  <path class="t" d="M360 252 c0 4.5 50 4.5 50 0 M360 258 c0 4.5 50 4.5 50 0"/>
+  <text x="385" y="302" text-anchor="middle" class="lab">Commandes</text>
+  <path class="t pt" d="M390 230 v18"/>
+
+  <!-- piscine boîte noire -->
+  <rect class="tf" x="30" y="350" width="880" height="48"/>
+  <text x="470" y="379" text-anchor="middle" style="font-weight:600">Boutique en ligne</text>
+
+  <!-- flux de message -->
+  <circle class="t" cx="150" cy="345" r="3.5"/>
+  <path class="t pt" d="M150 341 V112" marker-end="url(#flc)"/>
+  <text x="158" y="330" class="lab">nouvelle commande</text>
+</svg>
