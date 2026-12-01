@@ -11,3 +11,7 @@
 
 **JSON Schema — modèles de données**
 - *à venir*
+
+**Écrans d'Ossie Studio**
+- [[Référentiels|Référentiels]]
+- [[Fiche d’un référentiel|Fiche-référentiel]]

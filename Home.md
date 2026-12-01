@@ -21,6 +21,11 @@ Le wiki est rangé **par modèle**. Pour chaque type de modèle qu'Ossie sait de
 
 *À venir.*
 
+## Écrans d'Ossie Studio
+
+- [[Référentiels|Référentiels]] : la liste des référentiels, les filtres, la création.
+- [[Fiche d’un référentiel|Fiche-référentiel]] : les valeurs et le paramétrage (modèle, imports, historique).
+
 ---
 
 **Ajouter une page**
