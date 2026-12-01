@@ -87,10 +87,11 @@ Ce qui s'écrit sur les liens de ce type dans les diagrammes ArchiMate. Sans ét
 | Valeur | **Nom de la relation**, **Clé**, une propriété du type, ou **Texte fixe…** |
 | **Couleur** | Cochée, choisissez la couleur du texte. |
 | **Fond** | Cochée, choisissez une couleur de fond (jaune pâle par défaut). |
-| **Marge haute** / **Marge basse** | Un écart en pixels au-dessus ou en dessous de l'étiquette (200 au plus). |
+| **Marge haute** / **Marge basse** | Un écart en pixels entre l'étiquette et ce qui la précède ou la suit : le trait ou l'étiquette voisine (200 au plus). |
+| **Largeur** | La largeur de l'étiquette en pixels, de 40 à 600 (90 si vide). Un texte long tient sur moins de lignes. Une étiquette élargie à la souris dans un diagramme garde sa propre largeur. |
 
 - Les flèches montent ou descendent une étiquette ; la croix la retire.
-- L'**Aperçu** montre la pile autour du trait, avec couleurs, fonds et marges.
+- L'**Aperçu** montre la pile autour du trait, avec couleurs, fonds, marges et largeurs.
 - **+ Ajouter une étiquette**, puis **Enregistrer les étiquettes**.
 
 Une étiquette dont la valeur est vide n'est pas dessinée. Dans le diagramme, chaque étiquette se déplace à la souris.

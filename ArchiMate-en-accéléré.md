@@ -101,7 +101,13 @@ Trois couleurs = trois couches ; on traverse les couches avec *sert*, *réalise*
   - Ossie propose **les relations permises** entre ces deux types ; une liaison interdite par les règles ArchiMate est refusée d'office.
   - La pointe et le trait se dessinent tout seuls : à vous de vérifier le **sens**.
 - **Le panneau de droite** montre les propriétés de l'objet sélectionné, pilotées par le schéma de son type. C'est aussi là que se règlent les détails d'une relation (par exemple le sens d'un accès).
-- **Les étiquettes des relations** affichent le nom et, si le type le configure, des valeurs de l'objet, avec couleur, fond et marges. Déplacez-les à la souris : elles gardent leur place à l'enregistrement.
+- **Les étiquettes des relations** affichent le nom et, si le type le configure, des valeurs de l'objet, avec couleur, fond, marges et largeur. Elles s'empilent autour du trait sans se chevaucher.
+  - Déplacez-les à la souris : elles gardent leur place à l'enregistrement.
+  - Élargissez-en une par sa poignée quand son texte est coupé sur trop de lignes : sa largeur est gardée elle aussi.
+- **Sélectionner plusieurs éléments** :
+  - **Ctrl + clic** (**Cmd + clic** sur Mac) ou **Maj + clic** ajoute un élément à la sélection, ou l'en retire ;
+  - **Maj + glisser** sur le fond trace un lasso, et la touche **L** l'active aussi ;
+  - la sélection se déplace d'un bloc.
 - **Les vues** sont des onglets au-dessus du canevas : ajoutez, renommez, supprimez. Retirer un élément d'une vue ne le supprime pas de la cartographie : il reste posable ailleurs.
 
 > ⚠️ Pour relire une vue proposée par l'IA à partir d'un atelier : suivez chaque flèche dans le sens de sa pointe et demandez-vous « cette phrase est-elle vraie ? ». Une « Commande » posée en bleu ou un « sert » à l'envers — c'est là que se cachent 80 % des erreurs de dépouillement.
