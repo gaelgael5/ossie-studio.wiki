@@ -36,12 +36,14 @@ Les filtres se cumulent. « Aucun modèle ne correspond au filtre. » : élargis
 
 ## Créer un modèle
 
-Avec le droit de modifier la cartographie, deux entrées ouvrent la même fenêtre : le bouton **+ Nouveau modèle** en haut à droite, et la dernière vignette de la liste (« Un nom, un fichier de règles, une première vue »).
+Avec le droit de modifier la cartographie, deux entrées ouvrent la même fenêtre (son bouton **Aide** ramène à cette section) : le bouton **+ Nouveau modèle** en haut à droite, et la dernière vignette de la liste (« Un nom, un fichier de règles, une première vue »).
 
 1. Saisissez le **Libellé** : le **Slug** se remplit tout seul. Corrigez-le si besoin. Un slug déjà pris est refusé (« Ce slug est déjà pris par un modèle. »).
 2. Ajoutez une **Description** si vous le souhaitez.
 3. Choisissez le **Fichier de règles**. `standard.rules.yaml` est proposé par défaut. Ce fichier dit comment les objets de la cartographie deviennent des éléments ArchiMate (nom, documentation, propriétés). S'il n'existe pas encore, il est créé vide, et la règle par défaut d'Ossie s'applique.
 4. Nommez la **Première vue** (« Vue principale » par défaut) et, si besoin, choisissez son **Point de vue** ArchiMate (**aucun** par défaut).
+   - Survolez un point de vue dans la liste : sa raison s'affiche à côté (à quoi il sert, pour qui), sans le choisir. Un clic le choisit ; sa raison reste écrite sous la liste.
+   - Un point de vue limite les types d'éléments et de relations proposés dans la vue. **aucun** laisse la vue libre.
 5. Vérifiez les **Fichiers créés** : le modèle, son fichier graphique et, le cas échéant, le nouveau fichier de règles.
 6. **Créer et ouvrir** : le modèle est créé dans votre brouillon et s'ouvre dans l'éditeur.
 
