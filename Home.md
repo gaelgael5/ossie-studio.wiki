@@ -23,6 +23,15 @@ Le wiki est rangé **par modèle**. Pour chaque type de modèle qu'Ossie sait de
 
 ## Écrans d'Ossie Studio
 
+**Cartographie**
+- [[Types|Cartographie-Types]] : la liste des types.
+- Page d'un type : [[Résumé|Cartographie-Type-Résumé]] · [[Propriétés|Cartographie-Type-Propriétés]] · [[Relations|Cartographie-Type-Relations]] · [[Imports|Cartographie-Type-Imports]] · [[Exécution d’un import|Cartographie-Exécution-import]].
+- [[Objets|Cartographie-Objets]] : la liste des objets ; [[Fiche d’un objet|Cartographie-Fiche-objet]].
+- [[Modèles|Cartographie-Modèles]] (éditeur : [[ArchiMate en accéléré|ArchiMate-en-accéléré]]).
+- [[Processus|Cartographie-Processus]] (éditeur : [[BPMN en accéléré|BPMN-en-accéléré]]).
+- [[Décisions|Cartographie-Décisions]] (éditeur : [[DMN en accéléré|DMN-en-accéléré]]).
+
+**Référentiels**
 - [[Référentiels|Référentiels]] : la liste des référentiels, les filtres, la création.
 - [[Fiche d’un référentiel|Fiche-référentiel]] : les valeurs et le paramétrage (modèle, imports, historique).
 
