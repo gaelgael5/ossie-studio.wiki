@@ -4,7 +4,7 @@
 - [[BPMN en accéléré|BPMN-en-accéléré]]
 
 **ArchiMate — cartographie**
-- *à venir*
+- [[ArchiMate en accéléré|ArchiMate-en-accéléré]]
 
 **DMN — décisions**
 - *à venir*
