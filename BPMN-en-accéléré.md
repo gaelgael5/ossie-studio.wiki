@@ -15,7 +15,7 @@ Tout ce qu'il faut pour lire et corriger un processus dans Ossie Studio — rien
 
 ### Événements — les cercles
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/bpmn/evenement-debut.svg" width="56" height="44" alt="Début"> | **Début** (trait fin) | Ce qui déclenche le processus. Nommez-le comme un fait : *« Commande reçue »*. |
 | <img src="images/bpmn/evenement-fin.svg" width="56" height="44" alt="Fin"> | **Fin** (trait épais) | L'état dans lequel on termine : *« Commande expédiée »*, *« Commande rejetée »*. Un processus peut avoir plusieurs fins. |
@@ -24,7 +24,7 @@ Tout ce qu'il faut pour lire et corriger un processus dans Ossie Studio — rien
 
 ### Activités — les rectangles arrondis
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/bpmn/tache.svg" width="56" height="44" alt="Tâche"> | **Tâche** | Un travail, nommé **verbe + complément** : *« Vérifier la commande »*. En atelier, c'est le bon réflexe par défaut. |
 | <img src="images/bpmn/tache-utilisateur.svg" width="56" height="44" alt="Tâche utilisateur"> | **Tâche utilisateur** | Faite par une personne, dans un écran ou un outil. |
@@ -34,20 +34,20 @@ Tout ce qu'il faut pour lire et corriger un processus dans Ossie Studio — rien
 
 ### Passerelles — les losanges
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/bpmn/passerelle-exclusive.svg" width="56" height="44" alt="Passerelle exclusive"> | **Exclusive (X)** | **Un seul** chemin sort. Écrivez la question sur le losange (*« Commande valide ? »*) et la réponse sur chaque branche (*oui* / *non*). |
 | <img src="images/bpmn/passerelle-parallele.svg" width="56" height="44" alt="Passerelle parallèle"> | **Parallèle (+)** | **Tous** les chemins partent en même temps (préparer le colis *et* éditer la facture). Refermez toujours avec un second « + » quand il faut tout attendre. |
 
 ### Qui fait quoi — piscines et couloirs
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/bpmn/piscine.svg" width="56" height="44" alt="Piscine"> | **Piscine** (pool) | Une organisation ou un système : vous, le client, « Boutique en ligne ». Ses **couloirs** (lanes) sont les rôles à l'intérieur : *Client*, *Service des ventes*. Une tâche posée dans un couloir = « c'est ce rôle qui la fait ».<br>Une piscine sans détail (bande fermée) est une « boîte noire » : on sait qu'on lui parle, pas comment elle travaille — parfait pour une application posée depuis la carto. |
 
 ### Les données — vos objets métier et datasets
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/bpmn/objet-de-donnees.svg" width="56" height="44" alt="Objet de données"> | **Objet de données** | Une information qui circule : la commande, la facture. |
 | <img src="images/bpmn/stockage-de-donnees.svg" width="56" height="44" alt="Stockage de données"> | **Stockage de données** (cylindre) | Là où ça vit durablement : une base, un dataset. Reliez-le à une tâche en pointillé pour dire *« cette étape lit/écrit ce dataset »* — c'est exactement votre objectif de maîtrise des domaines. |
@@ -55,7 +55,7 @@ Tout ce qu'il faut pour lire et corriger un processus dans Ossie Studio — rien
 
 ### Les trois flèches
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/bpmn/flux-sequence.svg" width="56" height="44" alt="Flux de séquence"> | **Flux de séquence** (pleine) | « Ensuite ». Uniquement **à l'intérieur** d'une piscine. |
 | <img src="images/bpmn/flux-message.svg" width="56" height="44" alt="Flux de message"> | **Flux de message** (pointillée, pointe creuse) | Un échange **entre deux piscines** : mail, appel d'API, courrier. |

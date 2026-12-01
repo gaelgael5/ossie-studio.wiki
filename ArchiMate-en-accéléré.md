@@ -20,7 +20,7 @@ Deux réflexes de lecture :
 
 ### Couche métier — le jaune
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/archimate/acteur.svg" width="56" height="44" alt="Acteur"> | **Acteur** (bonhomme) | Une personne, une équipe, une organisation : *« Client »*, *« Service des ventes »*. Nommez-le par son nom stable, pas par un prénom. |
 | <img src="images/archimate/processus-metier.svg" width="56" height="44" alt="Processus métier"> | **Processus métier** (chevron, coins arrondis) | Un enchaînement d'activités, nommé **verbe + complément** : *« Prendre la commande »*. Le détail de ses étapes vit dans un diagramme BPMN, pas ici. |
@@ -30,7 +30,7 @@ Deux réflexes de lecture :
 
 ### Couche application — le bleu
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/archimate/composant-application.svg" width="56" height="44" alt="Composant d'application"> | **Composant d'application** (tenons) | Un logiciel ou un module : *« Boutique en ligne »*, *« Service de paiement »*. C'est l'unité qu'on déploie, qu'on achète, qu'on remplace. |
 | <img src="images/archimate/service-applicatif.svg" width="56" height="44" alt="Service applicatif"> | **Service applicatif** (pilule) | Ce que le composant **rend** comme service : *« Consultation du catalogue »*, *« Encaissement »*. C'est lui qu'on relie au métier. |
@@ -38,13 +38,13 @@ Deux réflexes de lecture :
 
 ### Couche technologie — le vert
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/archimate/noeud.svg" width="56" height="44" alt="Nœud"> | **Nœud** (boîte 3D) | Ce qui exécute ou héberge : *« Serveur web »*, un cluster, un poste. On lui **affecte** les composants qu'il fait tourner. |
 
 ### Et les neutres
 
-| | Élément | Usage |
+| Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/archimate/jonction.svg" width="56" height="44" alt="Jonction"> | **Jonction** (point) | Assemble ou sépare plusieurs branches **d'une même relation** : deux processus déclenchent la suite (*Et*), ou l'un *ou* l'autre (*Ou*). Ce n'est pas une passerelle BPMN : pas de question dessus. |
 | <img src="images/archimate/note.svg" width="56" height="44" alt="Note"> | **Note** | Un commentaire libre. En atelier, notez-y les doutes : *« périmètre à confirmer »*. |
@@ -54,7 +54,7 @@ Deux réflexes de lecture :
 
 Chaque flèche se lit **dans le sens de la pointe**, comme une phrase. Les quatre premières suffisent à 90 % des vues.
 
-| | Relation | Sens |
+| Pictogramme | Relation | Sens |
 |---|---|---|
 | <img src="images/archimate/sert.svg" width="56" height="44" alt="Sert"> | **Sert** (pleine, pointe ouverte) | « Rend service à » : *la Boutique en ligne **sert** la Prise de commande*. Du fournisseur vers le bénéficiaire. |
 | <img src="images/archimate/realise.svg" width="56" height="44" alt="Réalise"> | **Réalise** (pointillée, pointe creuse) | « Donne corps à » : *le dataset Commandes **réalise** l'objet métier Commande*. Toujours du concret vers l'abstrait. |
