@@ -22,33 +22,33 @@ Deux réflexes de lecture :
 
 | | Élément | Usage |
 |---|---|---|
-| ![Acteur](images/archimate/acteur.svg) | **Acteur** (bonhomme) | Une personne, une équipe, une organisation : *« Client »*, *« Service des ventes »*. Nommez-le par son nom stable, pas par un prénom. |
-| ![Processus métier](images/archimate/processus-metier.svg) | **Processus métier** (chevron, coins arrondis) | Un enchaînement d'activités, nommé **verbe + complément** : *« Prendre la commande »*. Le détail de ses étapes vit dans un diagramme BPMN, pas ici. |
-| ![Service métier](images/archimate/service-metier.svg) | **Service métier** (pilule, coins arrondis) | Ce que le métier **offre** à l'extérieur : *« Vente en ligne »*. Un service se consomme, un processus s'exécute. |
-| ![Objet métier](images/archimate/objet-metier.svg) | **Objet métier** (rectangle à bandeau) | Une information dont le métier parle : *« Commande »*, *« Facture »*. C'est le concept, pas son stockage. |
-| ![Événement métier](images/archimate/evenement-metier.svg) | **Événement métier** (fanion) | Un fait qui déclenche ou conclut : *« Commande reçue »*. Nommez-le comme un fait accompli. |
+| <img src="images/archimate/acteur.svg" width="56" height="44" alt="Acteur"> | **Acteur** (bonhomme) | Une personne, une équipe, une organisation : *« Client »*, *« Service des ventes »*. Nommez-le par son nom stable, pas par un prénom. |
+| <img src="images/archimate/processus-metier.svg" width="56" height="44" alt="Processus métier"> | **Processus métier** (chevron, coins arrondis) | Un enchaînement d'activités, nommé **verbe + complément** : *« Prendre la commande »*. Le détail de ses étapes vit dans un diagramme BPMN, pas ici. |
+| <img src="images/archimate/service-metier.svg" width="56" height="44" alt="Service métier"> | **Service métier** (pilule, coins arrondis) | Ce que le métier **offre** à l'extérieur : *« Vente en ligne »*. Un service se consomme, un processus s'exécute. |
+| <img src="images/archimate/objet-metier.svg" width="56" height="44" alt="Objet métier"> | **Objet métier** (rectangle à bandeau) | Une information dont le métier parle : *« Commande »*, *« Facture »*. C'est le concept, pas son stockage. |
+| <img src="images/archimate/evenement-metier.svg" width="56" height="44" alt="Événement métier"> | **Événement métier** (fanion) | Un fait qui déclenche ou conclut : *« Commande reçue »*. Nommez-le comme un fait accompli. |
 
 ### Couche application — le bleu
 
 | | Élément | Usage |
 |---|---|---|
-| ![Composant d'application](images/archimate/composant-application.svg) | **Composant d'application** (tenons) | Un logiciel ou un module : *« Boutique en ligne »*, *« Service de paiement »*. C'est l'unité qu'on déploie, qu'on achète, qu'on remplace. |
-| ![Service applicatif](images/archimate/service-applicatif.svg) | **Service applicatif** (pilule) | Ce que le composant **rend** comme service : *« Consultation du catalogue »*, *« Encaissement »*. C'est lui qu'on relie au métier. |
-| ![Objet de données](images/archimate/objet-de-donnees.svg) | **Objet de données** (table) | La donnée telle que l'application la stocke : *« Commandes »*, un dataset. Il **réalise** un objet métier — c'est cette flèche qui relie vos datasets à vos concepts. |
+| <img src="images/archimate/composant-application.svg" width="56" height="44" alt="Composant d'application"> | **Composant d'application** (tenons) | Un logiciel ou un module : *« Boutique en ligne »*, *« Service de paiement »*. C'est l'unité qu'on déploie, qu'on achète, qu'on remplace. |
+| <img src="images/archimate/service-applicatif.svg" width="56" height="44" alt="Service applicatif"> | **Service applicatif** (pilule) | Ce que le composant **rend** comme service : *« Consultation du catalogue »*, *« Encaissement »*. C'est lui qu'on relie au métier. |
+| <img src="images/archimate/objet-de-donnees.svg" width="56" height="44" alt="Objet de données"> | **Objet de données** (table) | La donnée telle que l'application la stocke : *« Commandes »*, un dataset. Il **réalise** un objet métier — c'est cette flèche qui relie vos datasets à vos concepts. |
 
 ### Couche technologie — le vert
 
 | | Élément | Usage |
 |---|---|---|
-| ![Nœud](images/archimate/noeud.svg) | **Nœud** (boîte 3D) | Ce qui exécute ou héberge : *« Serveur web »*, un cluster, un poste. On lui **affecte** les composants qu'il fait tourner. |
+| <img src="images/archimate/noeud.svg" width="56" height="44" alt="Nœud"> | **Nœud** (boîte 3D) | Ce qui exécute ou héberge : *« Serveur web »*, un cluster, un poste. On lui **affecte** les composants qu'il fait tourner. |
 
 ### Et les neutres
 
 | | Élément | Usage |
 |---|---|---|
-| ![Jonction](images/archimate/jonction.svg) | **Jonction** (point) | Assemble ou sépare plusieurs branches **d'une même relation** : deux processus déclenchent la suite (*Et*), ou l'un *ou* l'autre (*Ou*). Ce n'est pas une passerelle BPMN : pas de question dessus. |
-| ![Note](images/archimate/note.svg) | **Note** | Un commentaire libre. En atelier, notez-y les doutes : *« périmètre à confirmer »*. |
-| ![Cadre](images/archimate/cadre.svg) | **Cadre** (groupe) | Un rectangle pour ranger visuellement : un domaine, une zone. On peut y glisser des éléments ; il ne change rien au modèle. |
+| <img src="images/archimate/jonction.svg" width="56" height="44" alt="Jonction"> | **Jonction** (point) | Assemble ou sépare plusieurs branches **d'une même relation** : deux processus déclenchent la suite (*Et*), ou l'un *ou* l'autre (*Ou*). Ce n'est pas une passerelle BPMN : pas de question dessus. |
+| <img src="images/archimate/note.svg" width="56" height="44" alt="Note"> | **Note** | Un commentaire libre. En atelier, notez-y les doutes : *« périmètre à confirmer »*. |
+| <img src="images/archimate/cadre.svg" width="56" height="44" alt="Cadre"> | **Cadre** (groupe) | Un rectangle pour ranger visuellement : un domaine, une zone. On peut y glisser des éléments ; il ne change rien au modèle. |
 
 ## Les flèches — le cœur d'ArchiMate
 
@@ -56,16 +56,16 @@ Chaque flèche se lit **dans le sens de la pointe**, comme une phrase. Les quatr
 
 | | Relation | Sens |
 |---|---|---|
-| ![Sert](images/archimate/sert.svg) | **Sert** (pleine, pointe ouverte) | « Rend service à » : *la Boutique en ligne **sert** la Prise de commande*. Du fournisseur vers le bénéficiaire. |
-| ![Réalise](images/archimate/realise.svg) | **Réalise** (pointillée, pointe creuse) | « Donne corps à » : *le dataset Commandes **réalise** l'objet métier Commande*. Toujours du concret vers l'abstrait. |
-| ![Affecté à](images/archimate/affecte-a.svg) | **Affecté à** (boule au départ, pointe pleine) | « Est chargé de », « exécute » : *le Serveur web est **affecté à** la Boutique en ligne*, *l'acteur au processus*. |
-| ![Accède](images/archimate/accede.svg) | **Accède** (petits pointillés) | Lit ou écrit une donnée : *la Prise de commande **accède** à la Commande*. Le sens lecture/écriture se règle dans les propriétés. |
-| ![Déclenche](images/archimate/declenche.svg) | **Déclenche** (pleine, pointe pleine) | « Puis » : l'ordre entre deux processus ou événements. La seule flèche qui parle de temps. |
-| ![Flux](images/archimate/flux.svg) | **Flux** (pointillée, pointe pleine) | « Envoie à » : un échange d'information, sans dire qui commande qui. |
-| ![Composé de](images/archimate/compose-de.svg) | **Composé de** (losange plein côté tout) | « Fait partie de, et n'existe pas sans » : le module dans son application. |
-| ![Regroupe](images/archimate/regroupe.svg) | **Regroupe** (losange creux) | Un rassemblement plus lâche : le programme regroupe des projets qui vivraient sans lui. |
-| ![Est une sorte de](images/archimate/est-une-sorte-de.svg) | **Est une sorte de** (pleine, grand triangle creux) | La spécialisation : *« Vente en ligne » est une sorte de « Vente »*. |
-| ![Association](images/archimate/association.svg) | **Association** (trait simple) | Un lien dont on ne sait rien dire de plus. Le choix de repli honnête, à préciser plus tard. |
+| <img src="images/archimate/sert.svg" width="56" height="44" alt="Sert"> | **Sert** (pleine, pointe ouverte) | « Rend service à » : *la Boutique en ligne **sert** la Prise de commande*. Du fournisseur vers le bénéficiaire. |
+| <img src="images/archimate/realise.svg" width="56" height="44" alt="Réalise"> | **Réalise** (pointillée, pointe creuse) | « Donne corps à » : *le dataset Commandes **réalise** l'objet métier Commande*. Toujours du concret vers l'abstrait. |
+| <img src="images/archimate/affecte-a.svg" width="56" height="44" alt="Affecté à"> | **Affecté à** (boule au départ, pointe pleine) | « Est chargé de », « exécute » : *le Serveur web est **affecté à** la Boutique en ligne*, *l'acteur au processus*. |
+| <img src="images/archimate/accede.svg" width="56" height="44" alt="Accède"> | **Accède** (petits pointillés) | Lit ou écrit une donnée : *la Prise de commande **accède** à la Commande*. Le sens lecture/écriture se règle dans les propriétés. |
+| <img src="images/archimate/declenche.svg" width="56" height="44" alt="Déclenche"> | **Déclenche** (pleine, pointe pleine) | « Puis » : l'ordre entre deux processus ou événements. La seule flèche qui parle de temps. |
+| <img src="images/archimate/flux.svg" width="56" height="44" alt="Flux"> | **Flux** (pointillée, pointe pleine) | « Envoie à » : un échange d'information, sans dire qui commande qui. |
+| <img src="images/archimate/compose-de.svg" width="56" height="44" alt="Composé de"> | **Composé de** (losange plein côté tout) | « Fait partie de, et n'existe pas sans » : le module dans son application. |
+| <img src="images/archimate/regroupe.svg" width="56" height="44" alt="Regroupe"> | **Regroupe** (losange creux) | Un rassemblement plus lâche : le programme regroupe des projets qui vivraient sans lui. |
+| <img src="images/archimate/est-une-sorte-de.svg" width="56" height="44" alt="Est une sorte de"> | **Est une sorte de** (pleine, grand triangle creux) | La spécialisation : *« Vente en ligne » est une sorte de « Vente »*. |
+| <img src="images/archimate/association.svg" width="56" height="44" alt="Association"> | **Association** (trait simple) | Un lien dont on ne sait rien dire de plus. Le choix de repli honnête, à préciser plus tard. |
 
 ## L'exemple fil rouge : la boutique en ligne
 

@@ -17,49 +17,49 @@ Tout ce qu'il faut pour lire et corriger un processus dans Ossie Studio — rien
 
 | | Élément | Usage |
 |---|---|---|
-| ![Début](images/bpmn/evenement-debut.svg) | **Début** (trait fin) | Ce qui déclenche le processus. Nommez-le comme un fait : *« Commande reçue »*. |
-| ![Fin](images/bpmn/evenement-fin.svg) | **Fin** (trait épais) | L'état dans lequel on termine : *« Commande expédiée »*, *« Commande rejetée »*. Un processus peut avoir plusieurs fins. |
-| ![Intermédiaire message](images/bpmn/evenement-message.svg) | **Intermédiaire message** (double cercle, enveloppe) | Le processus **attend** une réponse, un mail, un accusé avant de continuer. |
-| ![Intermédiaire minuterie](images/bpmn/evenement-minuterie.svg) | **Intermédiaire minuterie** (horloge) | On attend un délai ou une échéance : *« 48 h sans réponse »*. |
+| <img src="images/bpmn/evenement-debut.svg" width="56" height="44" alt="Début"> | **Début** (trait fin) | Ce qui déclenche le processus. Nommez-le comme un fait : *« Commande reçue »*. |
+| <img src="images/bpmn/evenement-fin.svg" width="56" height="44" alt="Fin"> | **Fin** (trait épais) | L'état dans lequel on termine : *« Commande expédiée »*, *« Commande rejetée »*. Un processus peut avoir plusieurs fins. |
+| <img src="images/bpmn/evenement-message.svg" width="56" height="44" alt="Intermédiaire message"> | **Intermédiaire message** (double cercle, enveloppe) | Le processus **attend** une réponse, un mail, un accusé avant de continuer. |
+| <img src="images/bpmn/evenement-minuterie.svg" width="56" height="44" alt="Intermédiaire minuterie"> | **Intermédiaire minuterie** (horloge) | On attend un délai ou une échéance : *« 48 h sans réponse »*. |
 
 ### Activités — les rectangles arrondis
 
 | | Élément | Usage |
 |---|---|---|
-| ![Tâche](images/bpmn/tache.svg) | **Tâche** | Un travail, nommé **verbe + complément** : *« Vérifier la commande »*. En atelier, c'est le bon réflexe par défaut. |
-| ![Tâche utilisateur](images/bpmn/tache-utilisateur.svg) | **Tâche utilisateur** | Faite par une personne, dans un écran ou un outil. |
-| ![Tâche service](images/bpmn/tache-service.svg) | **Tâche service** (engrenage) | Faite automatiquement par un système, sans intervention humaine. |
-| ![Tâche manuelle](images/bpmn/tache-manuelle.svg) | **Tâche manuelle** (main) | Un geste physique, hors de tout système : *« Emballer le colis »*. |
-| ![Sous-processus](images/bpmn/sous-processus.svg) | **Sous-processus** (petit +) | Un paquet d'étapes replié, détaillé ailleurs. L'arme anti-diagramme-spaghetti. |
+| <img src="images/bpmn/tache.svg" width="56" height="44" alt="Tâche"> | **Tâche** | Un travail, nommé **verbe + complément** : *« Vérifier la commande »*. En atelier, c'est le bon réflexe par défaut. |
+| <img src="images/bpmn/tache-utilisateur.svg" width="56" height="44" alt="Tâche utilisateur"> | **Tâche utilisateur** | Faite par une personne, dans un écran ou un outil. |
+| <img src="images/bpmn/tache-service.svg" width="56" height="44" alt="Tâche service"> | **Tâche service** (engrenage) | Faite automatiquement par un système, sans intervention humaine. |
+| <img src="images/bpmn/tache-manuelle.svg" width="56" height="44" alt="Tâche manuelle"> | **Tâche manuelle** (main) | Un geste physique, hors de tout système : *« Emballer le colis »*. |
+| <img src="images/bpmn/sous-processus.svg" width="56" height="44" alt="Sous-processus"> | **Sous-processus** (petit +) | Un paquet d'étapes replié, détaillé ailleurs. L'arme anti-diagramme-spaghetti. |
 
 ### Passerelles — les losanges
 
 | | Élément | Usage |
 |---|---|---|
-| ![Passerelle exclusive](images/bpmn/passerelle-exclusive.svg) | **Exclusive (X)** | **Un seul** chemin sort. Écrivez la question sur le losange (*« Commande valide ? »*) et la réponse sur chaque branche (*oui* / *non*). |
-| ![Passerelle parallèle](images/bpmn/passerelle-parallele.svg) | **Parallèle (+)** | **Tous** les chemins partent en même temps (préparer le colis *et* éditer la facture). Refermez toujours avec un second « + » quand il faut tout attendre. |
+| <img src="images/bpmn/passerelle-exclusive.svg" width="56" height="44" alt="Passerelle exclusive"> | **Exclusive (X)** | **Un seul** chemin sort. Écrivez la question sur le losange (*« Commande valide ? »*) et la réponse sur chaque branche (*oui* / *non*). |
+| <img src="images/bpmn/passerelle-parallele.svg" width="56" height="44" alt="Passerelle parallèle"> | **Parallèle (+)** | **Tous** les chemins partent en même temps (préparer le colis *et* éditer la facture). Refermez toujours avec un second « + » quand il faut tout attendre. |
 
 ### Qui fait quoi — piscines et couloirs
 
 | | Élément | Usage |
 |---|---|---|
-| ![Piscine](images/bpmn/piscine.svg) | **Piscine** (pool) | Une organisation ou un système : vous, le client, « Boutique en ligne ». Ses **couloirs** (lanes) sont les rôles à l'intérieur : *Client*, *Service des ventes*. Une tâche posée dans un couloir = « c'est ce rôle qui la fait ».<br>Une piscine sans détail (bande fermée) est une « boîte noire » : on sait qu'on lui parle, pas comment elle travaille — parfait pour une application posée depuis la carto. |
+| <img src="images/bpmn/piscine.svg" width="56" height="44" alt="Piscine"> | **Piscine** (pool) | Une organisation ou un système : vous, le client, « Boutique en ligne ». Ses **couloirs** (lanes) sont les rôles à l'intérieur : *Client*, *Service des ventes*. Une tâche posée dans un couloir = « c'est ce rôle qui la fait ».<br>Une piscine sans détail (bande fermée) est une « boîte noire » : on sait qu'on lui parle, pas comment elle travaille — parfait pour une application posée depuis la carto. |
 
 ### Les données — vos objets métier et datasets
 
 | | Élément | Usage |
 |---|---|---|
-| ![Objet de données](images/bpmn/objet-de-donnees.svg) | **Objet de données** | Une information qui circule : la commande, la facture. |
-| ![Stockage de données](images/bpmn/stockage-de-donnees.svg) | **Stockage de données** (cylindre) | Là où ça vit durablement : une base, un dataset. Reliez-le à une tâche en pointillé pour dire *« cette étape lit/écrit ce dataset »* — c'est exactement votre objectif de maîtrise des domaines. |
-| ![Annotation](images/bpmn/annotation.svg) | **Annotation** | Un commentaire libre, accroché à n'importe quoi. En atelier, notez-y les doutes : *« à confirmer avec la compta »*. |
+| <img src="images/bpmn/objet-de-donnees.svg" width="56" height="44" alt="Objet de données"> | **Objet de données** | Une information qui circule : la commande, la facture. |
+| <img src="images/bpmn/stockage-de-donnees.svg" width="56" height="44" alt="Stockage de données"> | **Stockage de données** (cylindre) | Là où ça vit durablement : une base, un dataset. Reliez-le à une tâche en pointillé pour dire *« cette étape lit/écrit ce dataset »* — c'est exactement votre objectif de maîtrise des domaines. |
+| <img src="images/bpmn/annotation.svg" width="56" height="44" alt="Annotation"> | **Annotation** | Un commentaire libre, accroché à n'importe quoi. En atelier, notez-y les doutes : *« à confirmer avec la compta »*. |
 
 ### Les trois flèches
 
 | | Élément | Usage |
 |---|---|---|
-| ![Flux de séquence](images/bpmn/flux-sequence.svg) | **Flux de séquence** (pleine) | « Ensuite ». Uniquement **à l'intérieur** d'une piscine. |
-| ![Flux de message](images/bpmn/flux-message.svg) | **Flux de message** (pointillée, pointe creuse) | Un échange **entre deux piscines** : mail, appel d'API, courrier. |
-| ![Association](images/bpmn/association.svg) | **Association** (pointillée simple) | Relie une donnée ou une annotation à une étape. Pas de notion d'ordre. |
+| <img src="images/bpmn/flux-sequence.svg" width="56" height="44" alt="Flux de séquence"> | **Flux de séquence** (pleine) | « Ensuite ». Uniquement **à l'intérieur** d'une piscine. |
+| <img src="images/bpmn/flux-message.svg" width="56" height="44" alt="Flux de message"> | **Flux de message** (pointillée, pointe creuse) | Un échange **entre deux piscines** : mail, appel d'API, courrier. |
+| <img src="images/bpmn/association.svg" width="56" height="44" alt="Association"> | **Association** (pointillée simple) | Relie une donnée ou une annotation à une étape. Pas de notion d'ordre. |
 
 ## L'exemple fil rouge : traiter une commande
 
