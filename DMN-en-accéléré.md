@@ -134,7 +134,6 @@ Un DRD se lit vers le haut, il s'exécute vers le bas.
 
 > ⚠️ Pour relire une décision proposée par l'IA à partir d'un atelier : prenez trois cas réels, dont un cas limite (pile sur une borne, catégorie inattendue), et passez-les dans la table à la main. Chaque cas doit tomber sur une ligne, et une seule en Unique. C'est aux bornes et dans les catégories oubliées que se cachent la plupart des erreurs.
 
-Pour s'entraîner sans risque : la [page de démonstration d'urban-dmn](https://gaelgael5.github.io/urban-dmn/), qui contient cet exemple de remise.
 
 ## Mini-glossaire FR ↔ EN
 

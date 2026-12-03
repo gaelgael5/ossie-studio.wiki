@@ -1,6 +1,6 @@
 L'onglet **Imports** de la page d'un type sert à créer ou mettre à jour les objets de ce type à partir d'un fichier (CSV, Excel ou JSON). Cette page décrit l'onglet ; le détail d'une exécution qui a gardé des éléments est expliqué dans [[Exécution d'un import|Cartographie-Exécution-import]].
 
-> **L'idée en 30 secondes.** Un import se prépare une fois et se rejoue à chaque nouveau fichier. Vous déposez un **fichier d'exemple**, vous dites quelle colonne remplit quelle propriété, Ossie écrit un **template JSLT** qui transforme chaque ligne en un objet du type. Vous **testez** sans rien écrire, puis vous **importez** : les objets sont créés ou modifiés dans votre brouillon. **Une ligne = un objet**, reconnu par sa **clé**.
+> **L'idée en 30 secondes.** Un import se prépare une fois et se rejoue à chaque nouveau fichier. Vous déposez un **fichier d'exemple**, vous dites quelle colonne remplit quelle propriété, Ossie écrit un **template JSLT** qui transforme chaque ligne en un objet du type. Vous l'essayez avec **Tester l'exécution**, sans rien écrire, puis vous **importez** : les objets sont créés ou modifiés dans votre brouillon. **Une ligne = un objet**, reconnu par sa **clé**.
 
 ## La liste des imports
 
@@ -57,7 +57,7 @@ La documentation du langage JSLT est en lien sous les icônes.
 
 ## Lire le résultat
 
-À droite, **Résultat sur le fichier d'exemple** (après un test) ou le compte rendu de l'import :
+À droite, **Résultat sur le fichier d'exemple** (après **Tester l'exécution**) ou le compte rendu de l'import :
 
 - des compteurs : lignes, **nouvelle(s)**, **modifiée(s)**, **inchangée(s)**, **supprimée(s)**, **absent(s) gardé(s)**, **gardé(s) car utilisé(s)**, **en erreur**, **taguée(s)** ;
 - les **différences** ligne par ligne : nouvelle valeur, propriété avant → après, absent supprimé ou gardé (avec la raison). Une clé mène à la fiche de l'objet ;
@@ -65,6 +65,12 @@ La documentation du langage JSLT est en lien sous les icônes.
 - **Télécharger les erreurs (CSV)** : numéro de ligne, message, puis la ligne complète du fichier.
 
 Une erreur dans le template lui-même s'affiche à part, avec la ligne en cause et une piste de correction.
+
+### Les modèles qui citent un objet supprimé
+
+Si l'import va supprimer des objets encore cités par des modèles (diagrammes), le résultat l'annonce : « N modèles citent un objet que cet import va supprimer », avec, pour chaque modèle, un lien qui l'ouvre et les clés des objets en cause. C'est un avertissement : la présence dans un modèle ne retient pas un objet, et l'import ne réécrit jamais un modèle. Ces modèles ne s'enregistreront plus tant que vous n'aurez pas retiré ces éléments. Pour l'éviter, corrigez le fichier ou le template (une clé qui change crée un autre objet), ou choisissez de garder les absents.
+
+Après l'import, le compte rendu le rappelle (« N modèles citaient un objet que cet import a supprimé ») : ouvrez chaque modèle et utilisez **Retirer les éléments disparus et enregistrer**, voir [[Modèles|Cartographie-Modèles]].
 
 ### Le diagnostic des clés
 
@@ -79,7 +85,15 @@ L'import applique **ce que l'écran montre** (template, réglages, fichier), mê
 - seuls un template illisible ou un fichier sans aucune ligne valide refusent l'import : rien n'est écrit ;
 - un fichier sans changement n'écrit rien.
 
-**Lignes taguées.** Si une valeur manque au référentiel lié à une propriété, la ligne n'est pas refusée mais **taguée**. Avant d'écrire, Ossie affiche **Lignes taguées à vérifier** : cochez **Refuser** sur celles à ne pas importer, puis **Importer toutes les lignes** ou **Importer (N lignes refusées)**. Les autres sont importées, et l'objet est signalé sur sa fiche.
+### Les lignes taguées
+
+Si une valeur manque au référentiel lié à une propriété, la ligne n'est pas refusée mais **taguée**. Avant d'écrire, Ossie s'arrête et affiche **Lignes taguées à vérifier**. Chaque ligne dit sa clé, son numéro, et pour chaque valeur en cause « propriété : valeur absente du référentiel … ».
+
+- **Refuser** : cochez cette case sur les lignes à ne pas importer. Une ligne refusée n'est pas écrite, et l'élément existant de même clé n'est pas supprimé.
+- **Ajouter au référentiel** : à côté d'une valeur en cause, ajoute cette valeur, telle qu'écrite dans la ligne, comme nouveau code du référentiel, dans votre brouillon. Ossie revérifie aussitôt toutes les lignes taguées : celles qui n'ont plus de valeur absente disparaissent de la liste, avec leur case **Refuser**. Quand il n'en reste aucune, « Plus aucune ligne taguée : l'import peut être relancé sans avertissement. » ; relancez l'import. Rien n'est écrit dans les objets à ce moment-là.
+- L'ajout est impossible, avec la raison, pour un référentiel à clé composée, un référentiel à usage interne de l'application, ou un référentiel dont d'autres propriétés obligatoires devraient être remplies. Il demande le droit de modifier les référentiels.
+
+Puis **Importer toutes les lignes** ou **Importer (N lignes refusées)** ; **Annuler** renonce. Les lignes non refusées sont importées, et l'objet est signalé sur sa fiche.
 
 Si des objets à supprimer sont encore utilisés, ils sont gardés : « N éléments gardés car utilisés — **voir le détail** » mène à la page de l'exécution.
 
@@ -97,4 +111,4 @@ Dans les deux derniers cas, un objet encore visé par une relation est **gardé 
 
 Le fichier d'exemple, la lecture, la stratégie, les correspondances et le template restent **en attente** jusqu'au bouton **Enregistrer** en haut de la page (ou Ctrl+S). Changer d'import ou quitter la page avec des modifications en attente vous le demande.
 
-Sans le droit de modifier la cartographie, l'onglet se consulte et se teste : pas d'ajout, pas d'import, réglages grisés.
+Sans le droit de modifier la cartographie, l'onglet se consulte, et **Tester l'exécution** reste possible : pas d'ajout, pas d'import, réglages grisés.

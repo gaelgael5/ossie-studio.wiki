@@ -1,4 +1,4 @@
-L'écran **Modèles** (menu **Cartographie**) montre les diagrammes ArchiMate de l'espace, en vignettes, et permet d'en créer. Cette page ne couvre que la liste ; pour dessiner dans un modèle ouvert, voir [[ArchiMate en accéléré|ArchiMate-en-accéléré]].
+L'écran **Modèles** (menu **Cartographie**) montre les diagrammes ArchiMate de l'espace, en vignettes, et permet d'en créer. Cette page couvre la liste, et les éléments disparus qu'un modèle ouvert peut signaler ; pour dessiner dans un modèle ouvert, voir [[ArchiMate en accéléré|ArchiMate-en-accéléré]].
 
 > **L'idée en 30 secondes.** Un modèle est un **diagramme ArchiMate** qui **retient des objets existants** de la cartographie, sans les recopier. Il contient une ou plusieurs **vues**. Supprimer un modèle ne supprime jamais ses objets : ils restent dans [[Objets|Cartographie-Objets]] et dans les autres modèles.
 
@@ -55,6 +55,18 @@ Avec le droit de modifier la cartographie, deux entrées ouvrent la même fenêt
 2. **Confirmer la suppression**, ou **Annuler**.
 
 Seuls le modèle et son fichier graphique disparaissent, dans votre brouillon. Les objets, les relations et le fichier de règles restent.
+
+## Éléments disparus de la cartographie
+
+Un objet ou une relation peut disparaître de la cartographie alors qu'un modèle le cite encore, par exemple supprimé par un import. Le modèle s'ouvre quand même, et un bandeau le signale en tête de l'éditeur : « N éléments de ce modèle n'existent plus dans la cartographie ».
+
+- Le bandeau liste chaque élément disparu, par son type et sa clé : **élément** ou **relation**, avec la mention « une de ses extrémités a disparu » pour une relation dont un objet n'existe plus, et « dessinée dans aucune vue » pour une relation qui n'est que citée.
+- Sur le dessin, un élément disparu porte le nom « ⚠ Disparu : CLÉ ».
+- Le modèle ne s'enregistre pas tant qu'il en cite. Retirez-les un par un sur le dessin, ou tous d'un geste avec **Retirer les éléments disparus et enregistrer**, puis posez à leur place les objets actuels.
+
+Ossie ne remplace jamais un élément disparu par un autre objet : c'est à vous de choisir lequel le remplace. Le même bandeau apparaît si un objet est supprimé pendant que le modèle est ouvert, au moment d'enregistrer.
+
+Sans le droit de modifier la cartographie, le bandeau s'affiche sans bouton : une personne qui peut modifier la cartographie peut retirer ces éléments.
 
 ## Droits et lecture seule
 

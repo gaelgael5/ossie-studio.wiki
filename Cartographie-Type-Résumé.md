@@ -64,6 +64,7 @@ Un clic sur une ligne affiche l'objet dans la partie droite. Sans sélection, el
 - En tête : le nom, la clé et la documentation de l'objet.
 - Les propriétés sont rangées par **catégories**, celles définies dans l'onglet [[Propriétés|Cartographie-Type-Propriétés]].
 - Un clic sur une valeur l'ouvre en saisie.
+- L'horloge au bout de la ligne d'une propriété ouvre son **Historique** : chaque changement, du plus récent au plus ancien, avec sa date, son auteur et la valeur avant → après. Ce que votre brouillon change encore figure en tête, marqué **Non commitée**. **Voir plus** charge les changements plus anciens.
 - Un compteur indique « N modifications » et, s'il y a lieu, « N erreurs ».
 - **Annuler** et **Enregistrer** apparaissent dès qu'une valeur a changé. Une valeur obligatoire manquante ou une erreur bloque l'enregistrement.
 - **YAML** montre le fichier de l'objet ; **Fiche** revient aux propriétés.

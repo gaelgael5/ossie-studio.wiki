@@ -18,7 +18,7 @@ Tout ce qu'il faut pour lire et corriger un processus dans Ossie Studio — rien
 | Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/bpmn/evenement-debut.svg" width="56" height="44" alt="Début"> | **Début** (trait fin) | Ce qui déclenche le processus. Nommez-le comme un fait : *« Commande reçue »*. |
-| <img src="images/bpmn/evenement-fin.svg" width="56" height="44" alt="Fin"> | **Fin** (trait épais) | L'état dans lequel on termine : *« Commande expédiée »*, *« Commande rejetée »*. Un processus peut avoir plusieurs fins. |
+| <img src="images/bpmn/evenement-fin.svg" width="56" height="44" alt="Fin"> | **Fin** (trait épais) | L'état dans lequel on termine : *« Commande facturée »*, *« Commande rejetée »*. Un processus peut avoir plusieurs fins. |
 | <img src="images/bpmn/evenement-message.svg" width="56" height="44" alt="Intermédiaire message"> | **Intermédiaire message** (double cercle, enveloppe) | Le processus **attend** une réponse, un mail, un accusé avant de continuer. |
 | <img src="images/bpmn/evenement-minuterie.svg" width="56" height="44" alt="Intermédiaire minuterie"> | **Intermédiaire minuterie** (horloge) | On attend un délai ou une échéance : *« 48 h sans réponse »*. |
 
@@ -29,7 +29,7 @@ Tout ce qu'il faut pour lire et corriger un processus dans Ossie Studio — rien
 | <img src="images/bpmn/tache.svg" width="56" height="44" alt="Tâche"> | **Tâche** | Un travail, nommé **verbe + complément** : *« Vérifier la commande »*. En atelier, c'est le bon réflexe par défaut. |
 | <img src="images/bpmn/tache-utilisateur.svg" width="56" height="44" alt="Tâche utilisateur"> | **Tâche utilisateur** | Faite par une personne, dans un écran ou un outil. |
 | <img src="images/bpmn/tache-service.svg" width="56" height="44" alt="Tâche service"> | **Tâche service** (engrenage) | Faite automatiquement par un système, sans intervention humaine. |
-| <img src="images/bpmn/tache-manuelle.svg" width="56" height="44" alt="Tâche manuelle"> | **Tâche manuelle** (main) | Un geste physique, hors de tout système : *« Emballer le colis »*. |
+| <img src="images/bpmn/tache-manuelle.svg" width="56" height="44" alt="Tâche manuelle"> | **Tâche manuelle** (main) | Un geste physique, hors de tout système : *« Emballer la commande »*. |
 | <img src="images/bpmn/sous-processus.svg" width="56" height="44" alt="Sous-processus"> | **Sous-processus** (petit +) | Un paquet d'étapes replié, détaillé ailleurs. L'arme anti-diagramme-spaghetti. |
 
 ### Passerelles — les losanges
@@ -37,7 +37,7 @@ Tout ce qu'il faut pour lire et corriger un processus dans Ossie Studio — rien
 | Pictogramme | Élément | Usage |
 |---|---|---|
 | <img src="images/bpmn/passerelle-exclusive.svg" width="56" height="44" alt="Passerelle exclusive"> | **Exclusive (X)** | **Un seul** chemin sort. Écrivez la question sur le losange (*« Commande valide ? »*) et la réponse sur chaque branche (*oui* / *non*). |
-| <img src="images/bpmn/passerelle-parallele.svg" width="56" height="44" alt="Passerelle parallèle"> | **Parallèle (+)** | **Tous** les chemins partent en même temps (préparer le colis *et* éditer la facture). Refermez toujours avec un second « + » quand il faut tout attendre. |
+| <img src="images/bpmn/passerelle-parallele.svg" width="56" height="44" alt="Passerelle parallèle"> | **Parallèle (+)** | **Tous** les chemins partent en même temps (préparer la commande *et* éditer la facture). Refermez toujours avec un second « + » quand il faut tout attendre. |
 
 ### Qui fait quoi — piscines et couloirs
 
@@ -68,17 +68,17 @@ Tout ce qu'il faut pour lire et corriger un processus dans Ossie Studio — rien
 Lisez avec le jeton :
 
 - La **Boutique en ligne** (boîte noire, rattachée à un objet de la carto) envoie un **message** qui déclenche le début « Commande passée ».
-- Le **Client** confirme son adresse.
+- Le **Client** confirme sa commande.
 - Le **Service des ventes** vérifie la commande, en lisant le dataset **Commandes** (association pointillée).
 - La passerelle **X** tranche :
-  - *oui* → tâche service « Expédier » → fin « expédiée » ;
+  - *oui* → tâche service « Facturer » → fin « facturée » ;
   - *non* → fin « rejetée ».
 
 Deux couloirs = deux rôles ; deux fins = deux issues possibles.
 
 ## Les 7 règles d'or
 
-1. Un seul début par processus, et des fins qui nomment un **état** (« Commande expédiée »), pas une action.
+1. Un seul début par processus, et des fins qui nomment un **état** (« Commande facturée »), pas une action.
 2. Les tâches se nomment **verbe + complément** : « Vérifier la commande », jamais « Commande » ni « Vérification ».
 3. Une passerelle X porte une **question**, ses branches portent les **réponses**. Si vous ne savez pas écrire la question, l'atelier n'a pas fini de répondre.
 4. Ce qu'un « + » ouvre, un « + » le referme (sinon personne ne sait quand tout est terminé).
@@ -101,7 +101,6 @@ Deux couloirs = deux rôles ; deux fins = deux issues possibles.
 
 > ⚠️ Pour relire un processus proposé par l'IA à partir d'un atelier : suivez le jeton du début à chaque fin, et à chaque losange demandez-vous « la question et ses réponses sont-elles vraies ? ». C'est là que se cachent 80 % des erreurs de dépouillement.
 
-Pour s'entraîner sans risque : la [page de démonstration d'urban-bpmn](https://gaelgael5.github.io/urban-bpmn/).
 
 ## Mini-glossaire FR ↔ EN
 

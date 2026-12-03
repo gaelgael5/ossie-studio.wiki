@@ -112,7 +112,6 @@ Trois couleurs = trois couches ; on traverse les couches avec *sert*, *réalise*
 
 > ⚠️ Pour relire une vue proposée par l'IA à partir d'un atelier : suivez chaque flèche dans le sens de sa pointe et demandez-vous « cette phrase est-elle vraie ? ». Une « Commande » posée en bleu ou un « sert » à l'envers — c'est là que se cachent 80 % des erreurs de dépouillement.
 
-Pour s'entraîner sans risque : la [page de démonstration d'urban-archimate](https://gaelgael5.github.io/urban-archimate/).
 
 ## Mini-glossaire FR ↔ EN
 

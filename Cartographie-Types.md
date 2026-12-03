@@ -44,7 +44,9 @@ Le bouton **+ Ajouter** figure en haut à droite, et aussi sous forme de vignett
 2. À gauche, choisissez le **Type d'objet ArchiMate** dans la liste, rangée par couche. Le champ **Rechercher un type…** la filtre.
 3. À droite s'affiche ce que vous obtenez : la définition du type ArchiMate, la **Structure de données** de base, les **Propriétés propres à ce type ArchiMate**, les **Relations permises** et le **Fichier créé** (son chemin et son contenu).
 4. Le **libellé** se remplit avec le nom du type ArchiMate tant que vous n'avez rien saisi. Corrigez-le si besoin ; le **slug** suit le libellé.
-5. Pour un type qui repose sur **Processus métier**, un champ **Document de détail** apparaît : **Aucun**, **BPMN (processus)** ou **DMN (décision)**. BPMN est proposé par défaut.
+5. Pour certains types ArchiMate, un champ **Document de détail** apparaît : il dit quel document détaille les objets du type.
+   - Sur **Processus métier** : **Aucun**, **BPMN (processus)** ou **DMN (décision)**. BPMN est proposé par défaut.
+   - Sur **Interaction métier** ou **Interaction applicative** : **Aucun** ou **Séquence (diagramme de séquence)**. Séquence est proposé par défaut.
 6. **Ajouter** crée le type dans votre brouillon. Le bouton reste grisé tant qu'il manque le type ArchiMate, le libellé ou le slug.
 
 > ⚠️ Le slug devient le nom du fichier du type : il ne change plus après la création. Un slug déjà pris par un type de l'espace est refusé. Le type ArchiMate et le document de détail sont figés eux aussi.

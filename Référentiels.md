@@ -1,6 +1,6 @@
 L'écran **Référentiels** liste les référentiels de l'espace et permet d'en créer. Cette page n'en décrit que la liste ; une fois un référentiel ouvert, le bouton **Aide** mène à [[Fiche d’un référentiel|Fiche-référentiel]].
 
-> **L'idée en 30 secondes.** Un référentiel est une **liste de valeurs de référence partagées** : les transporteurs, les niveaux de criticité, les opérateurs… Chaque valeur a une **clé** stable et des propriétés décrites par un **modèle**. Les autres objets d'Ossie (assets, objets de la cartographie) s'y réfèrent au lieu de recopier la valeur, et Ossie signale ce qui n'existe pas dans le référentiel.
+> **L'idée en 30 secondes.** Un référentiel est une **liste de valeurs de référence partagées** : les pays, les niveaux de criticité, les devises… Chaque valeur a une **clé** stable et des propriétés décrites par un **modèle**. Les autres objets d'Ossie (assets, objets de la cartographie) s'y réfèrent au lieu de recopier la valeur, et Ossie signale ce qui n'existe pas dans le référentiel.
 
 ## Ce que montre la liste
 
@@ -30,7 +30,7 @@ Sans référentiel ouvert, la partie droite invite à en choisir un ou à en cr�
 2. Saisissez le **libellé** : le **slug** se remplit tout seul à partir du libellé. Corrigez-le si besoin avant de créer.
 3. **Créer** : le référentiel est créé dans votre brouillon, vide, et s'ouvre.
 
-> ⚠️ Le slug nomme le dossier du référentiel : il ne change plus une fois créé. Choisissez-le court et stable (`transporteurs`, pas `liste-transporteurs-2026`).
+> ⚠️ Le slug nomme le dossier du référentiel : il ne change plus une fois créé. Choisissez-le court et stable (`pays`, pas `liste-des-pays-2026`).
 
 Étape suivante : décrire ses propriétés et sa clé dans le paramétrage, puis saisir ou importer les valeurs — voir [[Fiche d’un référentiel|Fiche-référentiel]].
 

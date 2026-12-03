@@ -22,10 +22,38 @@ La barre du haut combine plusieurs réglages, qui se cumulent :
 - **Trier** : **Nom A → Z**, **Nom Z → A** ou **Modifiés récemment**.
 - **Regrouper** : **En vrac**, ou **Par type** (une section par type, avec son titre et son nombre d'objets).
 - **Affichage** : **Vignettes** ou **Liste**.
+- **Filtres** : un filtre sur n'importe quelle propriété (voir plus bas).
+- **Colonnes** : en **Liste** seulement, ajoute des propriétés en colonnes (voir plus bas).
 
-« Aucun objet ne correspond au filtre. » : élargissez la recherche ou le type.
+« Aucun objet ne correspond au filtre. » : élargissez la recherche ou le type. Si des filtres avancés sont actifs, le bouton **Retirer les filtres** les enlève tous d'un coup.
 
-> 💡 Le tri, le regroupement et l'affichage sont retenus par votre navigateur d'une visite à l'autre. Le type filtré et la recherche figurent dans l'adresse de la page : vous pouvez la partager ou la mettre en favori. Et **← Retour aux objets**, depuis une fiche, vous ramène à la liste telle que vous l'aviez laissée.
+> 💡 Le tri, le regroupement, l'affichage, les colonnes ajoutées et les filtres sont retenus par votre navigateur d'une visite à l'autre. Le type filtré et la recherche figurent dans l'adresse de la page : vous pouvez la partager ou la mettre en favori. Et **← Retour aux objets**, depuis une fiche, vous ramène à la liste telle que vous l'aviez laissée.
+
+## Filtrer sur une propriété
+
+Le bouton **Filtres** ouvre un petit formulaire :
+
+1. **Propriété** : choisissez-la dans **— Choisir une propriété —**. Sont proposés le **Nom**, la **Clé**, le **Type d’objet**, puis toutes les propriétés des types de l'espace, même si elles n'existent que sur certains types.
+2. **Opérateur** : il dépend du genre de la propriété.
+
+   | Genre | Opérateurs |
+   |---|---|
+   | Texte | **est égal à**, **contient**, **commence par**, **n’est pas égal à** |
+   | Nombre | **est égal à**, **<**, **>**, **entre** |
+   | Date | **avant**, **après**, **entre** |
+   | Oui/Non | **est vrai**, **est faux** |
+   | Liste de valeurs (et **Type d’objet**) | **est parmi** : cochez une ou plusieurs valeurs |
+   | Tous | **est vide**, **n’est pas vide** |
+
+3. **Valeur** : les valeurs déjà saisies dans les objets sont suggérées. Pour **entre**, une seconde borne **Jusqu’à** apparaît.
+4. **Ajouter le filtre**.
+
+Chaque filtre actif s'affiche en pastille sous la barre (« Propriété opérateur valeur »). La croix d'une pastille retire ce filtre.
+
+- Les filtres se cumulent : un objet doit les remplir tous.
+- Le texte se compare sans tenir compte de la casse ni des accents : « hamdi » trouve « EL HAMDI ».
+- Pour une propriété à plusieurs valeurs, il suffit qu'une des valeurs remplisse la condition.
+- Une propriété retirée de son type fait tomber son filtre, sans erreur.
 
 ## En vignettes
 
@@ -57,6 +85,12 @@ Un tableau, une ligne par objet :
 | **Type d'objet** | L'icône et le titre du type. |
 | **Relations** | Le nombre de relations qui touchent l'objet. |
 | **Modifié le** | La date de dernière modification, ou « — » si l'objet n'existe encore que dans votre brouillon. |
+
+### Ajouter des colonnes
+
+En **Liste**, le bouton **Colonnes** (suivi du nombre de colonnes ajoutées) liste toutes les propriétés des types de l'espace, chacune suivie des types qui la portent. Cochez celles à afficher : elles s'ajoutent après les colonnes fixes. Un objet dont le type n'a pas la propriété garde une case vide.
+
+Un clic sur l'en-tête d'une colonne ajoutée trie la liste sur cette propriété (▲) ; un second clic inverse l'ordre (▼). Les objets sans valeur restent en bas. Ce tri l'emporte sur le réglage **Trier**.
 
 Un clic sur une ligne (ou Entrée) ouvre la fiche de l'objet.
 

@@ -37,6 +37,13 @@ Le bloc **Propriétés · Type** montre les propriétés que le type définit, r
 - **Valeurs contraintes** : les propriétés liées à un référentiel (ou à un autre type d'objet) se choisissent dans une liste (**Choisir une valeur…**). L'état s'affiche dessous (« présente dans le référentiel », « absente du référentiel… », « lien cassé… »), avec un lien **Voir dans le référentiel** ou **Voir l'objet**.
 - « À renseigner avant d'enregistrer : … » liste les obligatoires encore vides.
 - **Modifier le type ↗** ouvre la fiche du type, pour ajouter ou changer des propriétés.
+- Une icône ⓘ à côté du nom d'une propriété montre son aide, quand le type en a réglé une.
+- Une propriété peut s'afficher ou se cacher selon les autres valeurs de l'objet (condition d'affichage réglée dans le type) : la fiche suit la saisie en direct. La valeur d'un champ caché reste dans l'objet.
+- L'horloge au bout de la ligne d'une propriété ouvre son historique : chaque changement avec sa date, son auteur et la valeur avant → après ; **Non commitée** pour ce que votre brouillon change encore ; **Voir plus** pour les plus anciens.
+
+## Historique
+
+Le bloc **Historique**, sous les propriétés, est replié : un clic sur son titre le déplie. Il liste les changements de l'objet, un par publication, du plus récent au plus ancien : la date, l'auteur, le message, puis chaque propriété changée (« propriété : avant → après »). Un texte long s'affiche « modifiée » : un clic déplie le texte **Avant** et **Après**. Ce que votre brouillon change encore figure en tête, marqué **Non commitée**. Vingt changements s'affichent d'abord ; **Voir plus** charge la suite. « Aucun changement enregistré » pour un objet sans historique.
 
 ## Enregistrer
 
@@ -90,10 +97,22 @@ Le type peut aussi régler des **vues**, affichées sous les présentations. Ell
 
 | Bloc | Quand il apparaît | Ce qu'il permet |
 |---|---|---|
-| **Détail BPMN** | Le type se détaille en BPMN. | **Ouvrir le détail BPMN**, ou **Créer le détail BPMN** (droit de modifier). Voir [[Processus|Cartographie-Processus]]. |
-| **Détail DMN** | Le type se détaille en DMN. | **Ouvrir le détail DMN**, ou **Créer le détail DMN**. Voir [[Décisions|Cartographie-Décisions]]. |
+| **Détail BPMN** | Le type se détaille en BPMN. | Les processus qui détaillent l'objet. Voir [[Processus|Cartographie-Processus]]. |
+| **Détail DMN** | Le type se détaille en DMN. | Les décisions qui détaillent l'objet. Voir [[Décisions|Cartographie-Décisions]]. |
+| **Détail séquence** | Le type se détaille en séquence. | Les diagrammes de séquence qui détaillent l'objet. Voir [[Séquences|Cartographie-Séquences]]. |
 | **Modèles** | L'objet figure dans des modèles. | La liste des [[modèles|Cartographie-Modèles]] qui le retiennent, chacun cliquable. |
 | **Fichier** | Toujours. | Le fichier de l'objet dans le dépôt (nommé d'après son type et sa clé), ses dates et auteurs de création et de modification, ou « pas encore publié : seulement dans votre brouillon ». |
+
+### Les documents de détail
+
+Un objet peut être détaillé par plusieurs documents du même standard : plusieurs processus BPMN, plusieurs décisions DMN ou plusieurs diagrammes de séquence. Le titre du bloc donne leur nombre ; chaque document est un lien qui l'ouvre, suivi de sa clé.
+
+Avec le droit de modifier :
+
+- **+ Nouveau** ouvre la fenêtre de création du document, déjà rattaché à cet objet.
+- **Rattacher un existant…** : choisissez le document dans **Choisir un document…**, puis **Rattacher**. Un document qui détaille déjà un autre objet porte la mention « détaille déjà … » : le rattacher ici le retire de l'autre, car un document ne détaille qu'un objet. « Aucun autre document à rattacher. » si tous sont déjà là.
+
+Sans le droit de modifier, un objet sans document affiche « Aucun détail BPMN. », « Aucun détail DMN. » ou « Aucun détail séquence. ».
 
 ## La fiche d'une relation
 

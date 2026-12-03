@@ -19,6 +19,7 @@ Une table, une ligne par valeur, une colonne par propriété du modèle.
 - **Rechercher** : filtre les lignes sur tout leur texte.
 - **Filtrer sur une propriété** : choisissez la propriété, puis la valeur cherchée.
 - **+ Ajouter** : ouvre une nouvelle valeur dans le panneau de droite.
+- Les valeurs s'affichent par pages de 50 : « Page N / M — N valeur(s) », avec **Précédente** et **Suivante**.
 - **Un clic sur une ligne** l'ouvre dans le panneau de droite, propriété par propriété.
   - Un clic sur une propriété ouvre son champ. Le contrôle (texte, liste, date, oui/non…) suit le type déclaré dans le modèle.
   - Les propriétés de la **clé** sont marquées d'un astérisque. Elles sont obligatoires et ne se modifient plus une fois la valeur créée.
@@ -40,8 +41,10 @@ Trois onglets. Un point ● sur un onglet signale des changements non enregistr�
 
 Le modèle décrit les propriétés des valeurs. Deux façons de l'éditer, qui restent synchronisées :
 
-- l'**éditeur visuel**, propriété par propriété : nom, type, obligatoire, valeurs permises… ;
-- le **YAML**, pour qui préfère le texte. Si le YAML devient illisible, rien n'est perdu : corrigez-le, l'éditeur visuel reprend.
+- l'**Éditeur visuel**, à gauche, propriété par propriété : nom, type, obligatoire, valeurs permises… ;
+- à droite, deux onglets : l'**Inspecteur** règle la propriété choisie dans l'éditeur visuel, le **YAML** montre le modèle en texte. Si le YAML devient illisible, rien n'est perdu : corrigez-le, l'éditeur visuel reprend.
+
+L'Inspecteur est le même que celui des types de la cartographie, sans la catégorie ni le masquage dans les fiches : libellé, aide, valeur par défaut, contrôle de la fiche (jauge à traits, lien, e-mail, lien par gabarit, date relative), unité, condition d'affichage et **Personnaliser l'affichage**. Leur détail est dans [[Propriétés d'un type|Cartographie-Type-Propriétés]]. Ces réglages s'enregistrent avec le modèle.
 
 Au-dessus du modèle, trois réglages :
 
@@ -55,7 +58,8 @@ Avant d'enregistrer, Ossie **vérifie le modèle contre les valeurs existantes**
 
 - « Les N valeurs existantes restent valides » : tout va bien ;
 - « Retirer « x » la retirerait de N valeur(s) » : une propriété supprimée emporte ses données ;
-- « N problème(s) dans les valeurs » ou « La clé n'est plus unique » : l'enregistrement sera refusé.
+- « N problème(s) dans les valeurs » ou « La clé n'est plus unique » : l'enregistrement sera refusé ;
+- « Modèle invalide : N problème(s). » : le modèle lui-même est mal écrit. Chaque problème est listé en rouge, avec l'endroit (la propriété en cause, ou **Modèle**) et ce qui ne va pas, par exemple « aucun type : choisissez texte, entier, nombre, booléen, objet ou liste ». Les références (`$ref`) et les définitions ne sont pas prises en charge dans un référentiel : décrivez l'objet directement à cet endroit.
 
 Une propriété qui fait partie de la clé ne peut ni être supprimée, ni devenir facultative, ni devenir un objet ou une liste : retirez-la d'abord de la clé.
 
@@ -78,7 +82,7 @@ La **stratégie de suppression** dit ce que deviennent les valeurs absentes du f
 | **On supprime les éléments absents que cet import a créés** | Seul ce que cet import avait créé disparaît. Ce qui a été saisi à la main ou par un autre import n'est jamais touché. |
 | **On supprime tous les éléments absents** | Le fichier fait foi pour tout le référentiel. |
 
-Dans tous les cas, une valeur encore utilisée ailleurs est gardée et signalée. Une ligne dont une valeur est absente d'un référentiel lié est **taguée** : cochez **Refuser** pour ne pas l'importer.
+Dans tous les cas, une valeur encore utilisée ailleurs est gardée et signalée. Une ligne dont une valeur est absente d'un référentiel lié est **taguée** : Ossie s'arrête sur **Lignes taguées à vérifier** avant d'écrire. Cochez **Refuser** pour ne pas importer une ligne, ou **Ajouter au référentiel** pour y ajouter la valeur manquante : les lignes qui n'ont plus de valeur absente disparaissent aussitôt de la liste. Le détail est le même que pour la cartographie, voir [[Imports d'un type|Cartographie-Type-Imports]].
 
 L'import s'écrit dans votre brouillon : « il reste à les publier ».
 
