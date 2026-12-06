@@ -24,6 +24,7 @@
 - [[Modèles|Cartographie-Modèles]]
 - [[Processus|Cartographie-Processus]]
 - [[Décisions|Cartographie-Décisions]]
+  - [[Personnalisation DMN|Cartographie-Personnalisation-DMN]]
 - [[Séquences|Cartographie-Séquences]]
 
 **Contrats et gouvernance**

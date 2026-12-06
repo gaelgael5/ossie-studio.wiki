@@ -77,3 +77,7 @@ Sur une vignette **Non rattachée à un objet de la cartographie**, cliquez **Ra
 
 - Sans le droit de modifier la cartographie, ou en consultant la version publiée, vous voyez et ouvrez les décisions, sans boutons de création, d'import, de rattachement ni de suppression.
 - Tout s'écrit dans **votre brouillon** ; les pastilles **nouveau** et **non publié** rappellent ce qui reste à publier.
+
+## Personnalisation
+
+Le bouton **Personnalisation** de l'onglet Décisions règle, pour tout l'espace, les objets admis par chaque élément DMN et le style des formes : voir [[Personnalisation des diagrammes DMN|Cartographie-Personnalisation-DMN]].
