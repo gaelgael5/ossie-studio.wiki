@@ -9,6 +9,7 @@
 - [[Sources|Sources]]
 - [[Curation|Curation]]
 - [[Domaines (Modèles)|Domaines]]
+  - [[Métriques|Domaine-Métriques]]
 
 **Référentiels**
 - [[Référentiels|Référentiels]]

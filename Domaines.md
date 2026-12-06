@@ -154,6 +154,8 @@ Le bloc **Métriques (N)** : « Une métrique se calcule sur un ou plusieurs dat
 
 **Enregistrer** l'écrit. Chaque métrique affiche « sur *datasets* », avec **Éditer** et **Retirer**.
 
+Tout le détail (exemples d'expressions, règle consultable / virtuel, effet d'un renommage) : [[Métriques d'un domaine|Domaine-Métriques]]. Le bouton **Aide** du bloc y mène.
+
 ## Le graphe du domaine
 
 Les datasets en cercle, reliés par leurs liens. « Trait plein coloré : relation Ossie (clé étrangère). Trait gris : référence d'objet. Cercle en pointillés : dataset virtuel. »
